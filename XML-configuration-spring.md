@@ -19,13 +19,14 @@
 	 search.search(arr,5);
 	// close the bean.
 	context.close();
+
       ``` 
      
 
 ## Dependency Injection:
-   ### Constructor Injection XML configuration:
 
     ```
+       ### Constructor Injection XML configuration:
     # Suppose we have a constructor like this:
 
     public BinarySearch(Sort sort,int searchValue) {
@@ -42,6 +43,7 @@
     </bean>
     ```
     ```
+    ### Setter Injection XML configuration:
     # Suppose we have a setter method like this:
 
     public void setSortService(Sort sort){

@@ -31,19 +31,17 @@
 ## Tips to create init and destroy method:
 
 ```
-   When using XML configuration, I want to provide additional details regarding the method signatures of the init-method  and destroy-method .
-
-  Access modifier
+  # Access modifier:
   The method can have any access modifier (public, protected, private)
 
-  Return type
+  # Return type:
   The method can have any return type. However, "void' is most commonly used. If you give a return type just note that you 
   will not be able to capture the return value. As a result, "void" is commonly used.
 
-  Method name
+  # Method name:
   The method can have any method name.
 
-  Arguments
+  # Arguments:
   The method can not accept any arguments. The method should be no-arg.
 ```
 ## Implementation

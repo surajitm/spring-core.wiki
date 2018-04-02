@@ -41,6 +41,21 @@
       <constructor-arg value="5"/>
     </bean>
     ```
+    # Suppose we have a setter method like this:
+    ```
+    public void setSortService(Sort sort){
+	   this.sort=sort;
+   }
+    
+    ```
+    ```
+   <bean id="mergeSortId" class="my.spring.xml.config.SI.MergeSort"/>
+    <bean id="quickSortId" class="my.spring.xml.config.SI.QuickSort"/>
+    
+    <bean id="binarySearchId" class="my.spring.xml.config.SI.BinarySearch">
+       <property name="sortService" ref="mergeSortId"/>
+    </bean>
+    ```
    
 ## Example: 
    * [XML Config](https://github.com/surajitm/spring-core/tree/master/src/main/java/my/spring/xml/config/CI)

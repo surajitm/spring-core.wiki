@@ -24,5 +24,21 @@
      
 
 ## Dependency Injection:
+   * Constructor Injection XML configuration:
+    ```
+    # Suppose we have a constructor like this:
+   
+    ```
+    public BinarySearch(Sort sort,int searchValue) {
+		this.sort=sort;
+		this.searchValue=searchValue;
+	}
+    ```
+    <bean id="mergeSortId" class="my.spring.xml.config.CI.MergeSort"/>
+    <bean id="binarySearchId" class="my.spring.xml.config.CI.BinarySearch">
+      <constructor-arg ref="mergeSortId"/> <!-- injected the merge sort bean -->
+      <constructor-arg value="5"/>
+    </bean>
+    ```
 
 ## Example: 

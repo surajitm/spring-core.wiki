@@ -24,7 +24,8 @@
      
 
 ## Dependency Injection:
-   * Constructor Injection XML configuration:
+   ### Constructor Injection XML configuration:
+
     ```
     # Suppose we have a constructor like this:
    
@@ -40,5 +41,6 @@
       <constructor-arg value="5"/>
     </bean>
     ```
-
+   
 ## Example: 
+   * [XML Config](https://github.com/surajitm/spring-core/tree/master/src/main/java/my/spring/xml/config/CI)

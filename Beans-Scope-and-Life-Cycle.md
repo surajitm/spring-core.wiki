@@ -24,6 +24,8 @@
    3)Dependencies injected.
    4)Internal Spring Processing.
    5)Your custom init method. 
+   6)Container shutdown
+   7)Your custom destroy method. 
    ```
 
 ## Tips to create init and destroy method:
@@ -44,4 +46,9 @@
   Arguments
   The method can not accept any arguments. The method should be no-arg.
     ```
+## Implementation:
+  
+```
+<bean id="" class="" init-method="<custom-init-method>" destroy-method="<custom-destroy-method>"/>
+```
 

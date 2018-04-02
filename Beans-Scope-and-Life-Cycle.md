@@ -50,4 +50,6 @@
 <bean id="" class="" init-method="<custom-init-method>" destroy-method="<custom-destroy-method>"/>
 
 ```
+## Special case with prototype scope:
+  * For "prototype" scoped beans, Spring does not call the destroy method.In other words spring does not complete the full life cycle.
 

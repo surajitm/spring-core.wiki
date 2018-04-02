@@ -45,10 +45,11 @@
 
   Arguments
   The method can not accept any arguments. The method should be no-arg.
-    ```
-## Implementation:
+```
+## Implementation
   
 ```
 <bean id="" class="" init-method="<custom-init-method>" destroy-method="<custom-destroy-method>"/>
+
 ```
 

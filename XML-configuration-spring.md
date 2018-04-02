@@ -46,8 +46,8 @@
     public void setSortService(Sort sort){
 	   this.sort=sort;
    }
-    
     ```
+
     ```
    <bean id="mergeSortId" class="my.spring.xml.config.SI.MergeSort"/>
     <bean id="quickSortId" class="my.spring.xml.config.SI.QuickSort"/>

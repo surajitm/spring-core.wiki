@@ -1,5 +1,5 @@
-# Development process:
+## Development process:
 
-# Dependency Injection with XML configuration:
+## Dependency Injection with XML configuration:
 
-#Example: 
+## Example: 

@@ -1,3 +1,5 @@
+## XML configuration
+
 ## @Component
 
 ## @Autowiring

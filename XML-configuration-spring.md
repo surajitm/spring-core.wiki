@@ -6,7 +6,7 @@
    * Use the bean to execute methods.
    * close the context.
 
-   ```
+       ```
          //create application context
 	 ClassPathXmlApplicationContext context=new ClassPathXmlApplicationContext("beans.xml");
 	 
@@ -19,8 +19,7 @@
 	 search.search(arr,5);
 	// close the bean.
 	context.close();
-
-   ``` 
+      ``` 
      
 
 ## Dependency Injection:
@@ -28,33 +27,32 @@
 
     ```
     # Suppose we have a constructor like this:
-   
-    ```
+
     public BinarySearch(Sort sort,int searchValue) {
 		this.sort=sort;
 		this.searchValue=searchValue;
 	}
-    ```
+   
+    # XML configuration for Constructor Injection would be:
+
     <bean id="mergeSortId" class="my.spring.xml.config.CI.MergeSort"/>
     <bean id="binarySearchId" class="my.spring.xml.config.CI.BinarySearch">
       <constructor-arg ref="mergeSortId"/> <!-- injected the merge sort bean -->
       <constructor-arg value="5"/>
     </bean>
     ```
-    # Suppose we have a setter method like this:
     ```
+    # Suppose we have a setter method like this:
+
     public void setSortService(Sort sort){
 	   this.sort=sort;
-   }
-    ```
-
-    ```
-   <bean id="mergeSortId" class="my.spring.xml.config.SI.MergeSort"/>
-    <bean id="quickSortId" class="my.spring.xml.config.SI.QuickSort"/>
-    
-    <bean id="binarySearchId" class="my.spring.xml.config.SI.BinarySearch">
+     }
+  
+     <bean id="mergeSortId" class="my.spring.xml.config.SI.MergeSort"/>
+     <bean id="quickSortId" class="my.spring.xml.config.SI.QuickSort"/>
+     <bean id="binarySearchId" class="my.spring.xml.config.SI.BinarySearch">
        <property name="sortService" ref="mergeSortId"/>
-    </bean>
+     </bean>
     ```
    
 ## Example: 

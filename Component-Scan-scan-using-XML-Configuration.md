@@ -10,6 +10,10 @@ It's a java annotation which is used to mark class as spring bean.
 We can provide bean id using below syntax:
 @Qualifier("beanId")
 ```
+## No Qualified bean id with @Component?
+```
+For @Component always use default contructor if you have a arg-contructor.Otherwise it will show No Qualified bean id.
+```
 
 ## What is default bean id for @component?
    * If you does not provide the bean id,then Default bean id will be used.If the class name is MergeSortService then default bean id will be "mergeSortService".

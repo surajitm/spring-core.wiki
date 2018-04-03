@@ -1,4 +1,4 @@
-# No XML:
+                                              # No Need to use XML!!!!!!!
 
 ## Creating a java configuration using @ComponentScan
   * Use @Configuration to mark the class that it is a configuration class.
@@ -16,6 +16,7 @@ public class AlgoConfig {
 ``` 
 ## How to define bean in configuration class-
 ```
+
 @Configuration
 //@ComponentScan("my.spring.java.config.bean")
 public class Config {
@@ -41,8 +42,6 @@ public class Config {
 }
 ```
 
-
-
 ## Development Process
    * Define the method to expose bean.
    * Inject bean dependencies.
@@ -51,5 +50,4 @@ public class Config {
 
 
 ## Dependency Injection
-
-## Example
+   * [@Autowired](https://github.com/surajitm/spring-core/wiki/Component-Scan-scan-using-XML-Configuration)

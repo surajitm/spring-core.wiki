@@ -1,4 +1,4 @@
-#  !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!No NEED OF XML CONFIG!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+#  !!!!!!!!!!!!No NEED OF XML CONFIG!!!!!!!!!!!!!!!!!
 
 ## Creating a java configuration using @ComponentScan
   * Use @Configuration to mark the class that it is a configuration class.
